@@ -47,6 +47,5 @@ mongod-*.exe
 mongodb-*.zip
 
 # env files (re-added after PolinRider cleanup)
-.env
-.env.*
 !.env.example
+config.bat
