@@ -45,4 +45,8 @@ next-env.d.ts
 *.lock
 mongod-*.exe
 mongodb-*.zip
-config.bat
+
+# env files (re-added after PolinRider cleanup)
+.env
+.env.*
+!.env.example
